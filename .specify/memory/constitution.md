@@ -1,50 +1,82 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+Sync Impact Report:
+Version change: INITIAL → 1.0.0
+Added principles:
+- I. Code Quality Discipline
+- II. Testing Standards 
+- III. User Experience Consistency
+- IV. Performance Requirements
+Added sections:
+- Healthcare Compliance
+- Quality Assurance
+Templates requiring updates:
+✅ plan-template.md (constitution check section aligns with principle-driven gates)
+✅ spec-template.md (success criteria requirements align with UX and performance principles)
+✅ tasks-template.md (testing phase requirements align with testing standards)
+⚠ checklist-template.md (may need healthcare-specific checklists)
+Follow-up TODOs: None - all placeholders filled
+-->
+
+# QA Live Healthcare Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Code Quality Discipline
+All code MUST meet defined quality standards before integration. Code quality is 
+non-negotiable in healthcare systems where bugs can impact patient safety. Every 
+module MUST pass static analysis, maintain >80% code coverage, follow established 
+design patterns, and include comprehensive documentation. Rationale: Healthcare 
+software demands the highest quality standards due to regulatory requirements 
+and patient safety implications.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. Testing Standards
+Test-driven development MUST be followed for all features. Tests MUST be written 
+before implementation and verified to fail. All user stories MUST have contract 
+tests, integration tests covering critical paths, and unit tests for business 
+logic. Automated testing gates MUST prevent untested code from reaching production. 
+Rationale: Healthcare applications require extensive testing to ensure reliability 
+and compliance with medical device regulations.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. User Experience Consistency  
+All user interfaces MUST follow consistent design patterns and accessibility 
+standards. Healthcare professionals rely on intuitive, predictable interfaces 
+during critical moments. UI components MUST be reusable, responsive, and comply 
+with WCAG 2.1 AA standards. Every interaction pattern MUST be documented and 
+validated through usability testing. Rationale: Consistent UX reduces cognitive 
+load for healthcare workers and minimizes errors during patient care.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. Performance Requirements
+All features MUST meet defined performance criteria before deployment. Response 
+times MUST be <200ms for critical operations, <1s for standard operations. 
+System MUST support 1000+ concurrent users with <5% performance degradation. 
+Database queries MUST be optimized and monitoring MUST alert on performance 
+regressions. Rationale: Healthcare systems must respond quickly during 
+emergencies and handle high loads during peak usage periods.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+## Healthcare Compliance
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+All development MUST comply with healthcare regulations and standards. HIPAA 
+compliance is mandatory for all patient data handling. Features handling 
+sensitive data MUST implement proper encryption, audit logging, and access 
+controls. Security reviews MUST be conducted for all new features touching 
+patient information. Data retention and deletion policies MUST be implemented 
+according to regulatory requirements.
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+## Quality Assurance
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+Quality gates MUST be enforced at every stage of development. All pull requests 
+MUST pass automated checks, security scans, and peer review. Performance testing 
+MUST be conducted for features affecting system load. User acceptance testing 
+MUST be completed for all user-facing features. Production deployments MUST 
+include rollback procedures and monitoring alerts.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+This constitution supersedes all other development practices and is binding for 
+all team members. All pull requests and code reviews MUST verify compliance with 
+these principles. Any complexity or deviation MUST be explicitly justified and 
+documented. Amendments require team consensus, documentation of impact, and 
+migration plan for existing code. The agent guidance file MUST be consulted 
+for runtime development guidance and kept current with active technologies.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2025-11-08 | **Last Amended**: 2025-11-08
